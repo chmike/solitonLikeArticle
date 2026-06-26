@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/1281109596.svg)](https://doi.org/10.5281/zenodo.20921478)
+
+
 # Soliton-like waves in a recurrent spiking neural network
 
 This Golang project models a 2D recurrent spiking neural network with discrete
